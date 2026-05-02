@@ -1,0 +1,145 @@
+body {
+    background-color: #E6F0FF;
+}
+
+* {
+   list-style-type: none; 
+   text-decoration: none;
+
+}
+
+input {
+    border: none;
+    outline: none;
+}
+
+
+#container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+form {
+    width: 60%;
+    margin: 0 auto;
+    /* padding-top: 10px; */
+}
+.senha {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+form input {
+    width: 100%;
+    height: 30px;
+}
+
+form {
+    gap: 16px;
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    height: 35px;
+    width: auto;
+}
+
+input[type="text"]::placeholder {
+    color: white;
+    font-size: 12px;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: 0 auto;
+}
+
+.conteudo {
+    width: 80%;
+    height: 90%;
+    display: flex;
+    flex-direction: row;
+}
+
+/* .borda {
+    border: 1px solid blue;
+} */
+
+.conteudo .itensEsq {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    padding: 0 30px;
+    background-color: #1c2abd;
+    /* border-radius: 100px; */
+    /* justify-content: center; */
+}
+
+.conteudo .itensEsq a {
+    color: white;
+}
+input{
+    margin-bottom: 15px;
+}
+.links {
+    width: 80%;
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding-left: 20%;
+}
+.esqueceu {
+    margin-right: 100px;
+}
+
+.conteudo .itensEsq h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 50px;
+    text-transform: uppercase;
+    color: #fff;
+    /* margin-bottom: 30px; */
+}
+
+.conteudo .itensEsq label {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+
+.conteudo .itensEsq input[type="text"] {
+    height: 30px;
+    outline: none;
+    margin-top: 10px;
+    color: white;
+    /* border-radius: 6px; */
+    
+    background-color: transparent;
+    border-bottom: 1px solid white;
+
+    /* border-color: rgb(174, 174, 174); */
+    /*  
+    border-bottom: 1px solid rgba(128, 128, 128, 0.487); */
+}
+
+.conteudo .itensEsq input[type="email"] {
+    margin-bottom: 30px;
+}
+
+
+.conteudo .itensDir {
+    width: 50%;
+    height: 100%;
+    background-color: #fff;
+}
+img{
+    width: 100%;
+    height: 100%;
+}

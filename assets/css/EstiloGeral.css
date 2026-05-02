@@ -1,0 +1,120 @@
+@import url(../css/Cabeçalho.css);
+@import url(../css/conteudo.css);
+@import url(../css/rodape.css);
+@import url(../css/media.css);
+@import url(../css/cores.css);
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+}
+
+.flexbox {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    color: rgb(27, 26, 26);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #173221;
+}
+
+body {
+    scrollbar-color: blue;
+}
+
+/* .borda {
+    border: 1px solid blue; 
+} */
+
+.verde {
+    background-color: #64CD32;
+}
+
+.azulEscuro {
+    background-color: #005AA0;
+}
+
+.lilas {
+    background-color: #AF9BFF;
+}
+
+.azulClaro {
+    background-color: #00B4E1;
+}
+
+#iluminacao {
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+    background-color: black;
+    cursor: pointer;
+    /* border: 1px solid red; */
+}
+
+#signo {
+    color: #64CD32;
+    /*font-style: italic;
+    color: #19ff28; */
+}
+
+#signo span {
+    color: #19ff28;
+}
+
+.dim {
+    height: 250px;
+    width: 30%;
+    border-radius: 25px;
+    transition: 1s;
+    box-shadow: 3px 3px 5px grey;
+    /* border: 1px solid black; */
+}
+
+.dim:hover {
+    transition: 1s;
+    box-shadow: 5px 5px 20px rgb(164, 164, 164);
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+body {
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+h4 {
+    /* color: #19ff28; */
+    color: rgb(21, 98, 253);
+}
+
+h1 {
+    /* color: #19ff28; */
+    color: #005AA0;
+}
+
+button {
+    color: #64CD32;
+}
+
+/* * div {
+    flex-wrap: wrap;
+} */

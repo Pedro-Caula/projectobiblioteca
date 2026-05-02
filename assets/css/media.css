@@ -1,0 +1,69 @@
+ /* @media (max-width: 900px) {
+    #conteudo * {
+        flex-direction: column;
+    }
+ } */
+
+
+@media screen and (max-width: 700px) {
+    /* CABEÇALHO */
+    .topo_logo .signo {
+        font-size: 20px;
+    }
+
+    .topo_logo {
+        display: flex;
+        padding: 15px 0px;
+    }
+
+    .topo_links .hiddenLinks {
+        display: none;
+    }
+
+    /* Parte do conteúdo */
+
+    #conteudo {
+        margin-top: 150px;
+    }
+
+    .grupo_conteudo {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        height: 300px;
+        /* font-size: 20px; */
+    }
+
+    .grupo_conteudo .le {
+        width: 100%;
+        /* align-items: center; */
+        justify-content: center;
+    }
+
+    .grupo_conteudo img {
+        /* max-width: 400px; */
+        width: 350px;
+        height: 300px;
+        margin: 0 auto;
+    }
+
+    .conteudo_grupo2 h1 {
+        font-size: 25px;
+        margin-top: 300px;
+        margin-bottom: 150px;
+    }
+    
+    .sessao_solucoes .grupo_solucoes {
+        flex-direction: column;
+        /* font-size: 10px; */
+    }
+    
+    .sessao_solucoes .grupo_solucoes h1 {
+        font-size: 14px;
+        line-height: normal;
+    }
+
+
+
+}

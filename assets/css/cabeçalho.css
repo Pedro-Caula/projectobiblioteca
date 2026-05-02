@@ -1,0 +1,106 @@
+#cabecalho {
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    width: 100%;
+    background-color: transparent;
+    margin-bottom: 100px;
+    background-color: white;
+    padding-top: 8px;
+    box-shadow: 1px 1px 5px rgb(212, 212, 212);
+    /* background-color: transparent; 
+     background:; 
+     left: 35px;
+    padding-bottom: 8px; */
+}
+
+.header {
+    width: 94%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* position: fixed; 
+    left: 35px; */
+}
+
+.topo_logo img {
+    width: 120px;
+    height: 50px;
+    margin-top: 5px;
+}
+
+
+
+
+.topo_links ul a {
+    padding: 0px 20px;
+    /* background-color: #19ff28; */
+    padding: 10px 10px;
+    transition: 1s;
+    border-radius: 15px;
+}
+
+.link_active {
+    padding: 0px 20px;
+    /* background-color:rgba(222, 255, 222, 0.647); */
+    background-color: rgba(173, 202, 246, 0.364);
+    padding: 10px 10px;
+    transition: 0.3s;
+    border-radius: 40px;
+}
+
+.topo_links a:hover {
+    background-color: rgba(173, 202, 246, 0.364);
+    padding: 10px 10px;
+    border-radius: 40px;
+    transition: 0.3s;
+    /* background-color: rgba(233, 233, 233, 0.451); */
+}
+
+.topo_links ul a {
+    margin-right: 20px;
+}
+
+.topo_links ul .btn {
+    margin-right: 20px;
+    padding: 15px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    background-color: white;
+    padding: 14px 35px;
+
+}
+
+.topo_links ul .btn1 {
+    border: 2px solid #05A0E1;
+    color: #05A0E1;
+    text-transform: capitalize;
+}
+
+.topo_links ul .btn1:hover {
+    cursor: pointer;
+}
+
+.topo_links ul .btn2 {
+    background-color: #05A0E1;
+    transition: 0.3s;
+}
+
+.topo_links ul .btn2:hover {
+    cursor: pointer;
+    background-color: #2cc0ff;
+    transition: 0.3s;
+}
+
+
+
+
+
+
+/* 
+a:hover {
+     background-color: whitesmoke; 
+} */

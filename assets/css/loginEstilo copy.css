@@ -1,0 +1,106 @@
+body {
+    background-color: #E6F0FF;
+}
+
+* {
+   list-style-type: none; 
+   text-decoration: none;
+   border: none;
+
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.conteudo {
+    width: 80%;
+    height: 85%;
+    display: flex;
+    flex-direction: row;
+}
+
+/* .borda {
+    border: 1px solid blue;
+} */
+
+.conteudo .itensEsq {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    padding: 0 30px;
+    background-color: #05A0E1;
+    /* border-radius: 100px; */
+    /* justify-content: center; */
+}
+input{
+   border-bottom: 2px solid white;
+    border: none;
+    outline: none;
+}
+
+
+.conteudo .itensEsq a {
+    color: rgb(25, 24, 24);
+}
+
+.links {
+    width: 100%;
+    margin: auto;
+    margin-top: 11px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    color: white;
+}
+
+.asd{
+    margin-left: 60px;
+   
+}
+
+.esqueceu {
+    margin-right: 100px;
+}
+
+.conteudo .itensEsq h2 {
+    text-align: center;
+    margin-top: 130px;
+    font-size: 50px;
+    text-transform: uppercase;
+    color: #fff;
+    /* margin-bottom: 30px; */
+}
+
+.conteudo .itensEsq label {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+
+
+.conteudo .itensEsq label  {
+    height: 40px;
+    outline: none;
+    border-radius: 6px;
+    padding-left: 5px;
+    border: none;
+    /* border-color: rgb(174, 174, 174); */
+    /*  
+    border-bottom: 1px solid rgba(128, 128, 128, 0.487); */
+}
+
+.conteudo .itensEsq input[type="email"] {
+    margin-bottom: 20px;
+}
+
+.conteudo .itensDir {
+    width: 50%;
+    height: 100%;
+    background-color: #fff;
+}

@@ -1,0 +1,31 @@
+
+        .entrar{
+            width: 100%;
+            height: 40px;
+            border-radius: 5px;
+            border: none;
+            text-align: center;
+            margin: 0;
+            background-color: rgba(71, 167, 6, 0.788);
+        }
+        .in{
+            width: 350px;
+            margin: auto;
+        }
+        .in input[type="password"],input[type="email"]{
+        background-color: #1c2abd;
+        border-bottom: 1px solid white;
+        font-size: 12px;
+        width: 350px;
+        }
+
+        input::placeholder{
+        color: white;
+        }
+
+        .ent{
+            width: 60%;
+            height: 40px;
+            margin: auto;
+        }
+      

@@ -1,0 +1,27 @@
+        #ab{
+            display: block;
+            border-radius: 5px;
+            padding:  10px;
+            color: blue;
+            font-weight: normal;
+            background-color: rgba(71, 167, 6, 0.788);
+            margin: auto;
+            margin: 5px;
+            text-align: center;
+        }
+        input[type="submit"]{
+            display: block;
+            border-radius: 5px;
+            padding:  10px;
+            color: blue;
+            font-weight: normal;
+            margin: auto;
+            margin: 5px;
+            text-align: center;
+        }
+        .bot{
+            display: flex;
+            flex-direction: column;
+            margin-top: 20px;
+        }
+    

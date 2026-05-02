@@ -1,0 +1,29 @@
+.acao * {
+    text-transform: capitalize;
+    text-decoration: none;
+    color: rgb(51, 50, 50);
+}
+
+.acao {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+table tbody td, th {
+    text-align: center;
+}
+
+/* table {
+    margin-top: 100px;
+    
+table thead th{
+    text-align: center;
+}
+
+
+
+table .listarId {
+    text-align: center;
+}
+} */

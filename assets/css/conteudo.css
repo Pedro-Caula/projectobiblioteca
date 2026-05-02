@@ -1,0 +1,43 @@
+/*CAPA*/
+
+.capa {
+    margin-top: 40px;
+    height: 100vh;
+}
+
+.content_capa h1,
+.content_capa p {
+    margin-bottom: 15px;
+}
+
+.content_capa h1 {
+    font-size: 40px;
+}
+
+.content_capa p {
+    font-size: 20px;
+}
+
+.content_capa button {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 20px;
+    color: #005AA0;
+}
+
+.content_capa button:hover {
+    background-color: rgb(141, 138, 138);
+    transition: .2s;
+    box-shadow: 0px 0px 0px rgb(164, 164, 164);
+    cursor: pointer;
+}
+
+/*CATÁLOGO*/
+.books_line_item {
+    border: 1px solid red;
+    margin-right: 5px;
+    width: 300px;
+    height: 300px;
+    margin-bottom: 10px;
+}
